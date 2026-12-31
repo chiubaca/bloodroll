@@ -1,0 +1,17 @@
+data/crawl.log
+data/crawl.lock
+data/crawl.pid
+crawler/cache.sqlite3*
+__pycache__/
+*.pyc
+.blood/
+/bloodroll
+cloudflare/node_modules/
+cloudflare/dist/
+cloudflare/.alchemy/
+cloudflare/.env
+cloudflare/.wrangler/
+
+# Nightly refresh logs and lock
+data/nightly-refresh.log
+data/nightly-refresh.lock
